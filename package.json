@@ -3,10 +3,10 @@
   "version": "1.2.17",
   "description": "Automatically updates the registered domain name at Cloudflare with your public IP address for your ioBroker. Dynamic DNS",
   "author": {
-    "name": "Marco15453",
+    "name": "IfNotPetya",
     "email": "contact@marco15453.dev"
   },
-  "homepage": "https://github.com/Marco15453/ioBroker.cloudflare",
+  "homepage": "https://github.com/IfNotPetya/ioBroker.cloudflare",
   "license": "MIT",
   "keywords": [
     "ioBroker",
@@ -19,7 +19,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Marco15453/ioBroker.cloudflare.git"
+    "url": "https://github.com/IfNotPetya/ioBroker.cloudflare.git"
   },
   "engines": {
     "node": ">= 22"
@@ -63,7 +63,7 @@
     "release": "release-script"
   },
   "bugs": {
-    "url": "https://github.com/Marco15453/ioBroker.cloudflare/issues"
+    "url": "https://github.com/IfNotPetya/ioBroker.cloudflare/issues"
   },
   "readmeFilename": "README.md"
 }

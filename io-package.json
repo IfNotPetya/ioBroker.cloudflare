@@ -123,7 +123,7 @@
       "uk": "Автоматично оновлює зареєстроване доменне ім’я в Cloudflare вашою публічною IP-адресою для вашого ioBroker. Динамічний DNS"
     },
     "authors": [
-      "Marco15453 <contact@marco15453.dev>"
+      "IfNotPetya <contact@marco15453.dev>"
     ],
     "keywords": [
       "DNS",
@@ -140,8 +140,8 @@
     "platform": "Javascript/Node.js",
     "icon": "cloudflare.png",
     "enabled": true,
-    "extIcon": "https://raw.githubusercontent.com/Marco15453/ioBroker.cloudflare/main/admin/cloudflare.png",
-    "readme": "https://github.com/Marco15453/ioBroker.cloudflare/blob/main/README.md",
+    "extIcon": "https://raw.githubusercontent.com/IfNotPetya/ioBroker.cloudflare/main/admin/cloudflare.png",
+    "readme": "https://github.com/IfNotPetya/ioBroker.cloudflare/blob/main/README.md",
     "loglevel": "info",
     "mode": "daemon",
     "type": "infrastructure",
