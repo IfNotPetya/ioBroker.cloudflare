@@ -1,9 +1,22 @@
 {
   "common": {
     "name": "cloudflare",
-    "version": "1.2.17",
+    "version": "1.2.18",
     "tier": 2,
     "news": {
+      "1.2.18": {
+        "en": "Added Sponserships\nFixed Wrong Repository URLs\nFixed errors",
+        "de": "Patenschaften hinzugefügt\nFalsche Repository-URLs behoben\nFehler behoben",
+        "ru": "Добавлены спонсорские услуги\nИсправлены неправильные URL репозитория\nИсправлены ошибки",
+        "pt": "Mais patrocínios\nURLs de repositório errados\nErros fixos",
+        "nl": "Sponsoring toegevoegd\nVerkeerde URL's van de repository opgelost\nFouten opgelost",
+        "fr": "Parrainages ajoutés\nMauvaises URL de dépôt corrigées\nErreurs corrigées",
+        "it": "Sponsorizzazioni aggiunte\nURL di archivio errati\nErrori fissi",
+        "es": "Más patrocinios\nSe corrigieron URL de repositorio erróneas\nErrores fijos",
+        "pl": "Dodano Sponsorship\nNaprawiono nieprawidłowe adresy URL repozytorium\nNaprawiono błędy",
+        "uk": "Додані спонсорські послуги\nВиправлені неправильні URL-адреси схови\nВиправлені помилки",
+        "zh-cn": "增加了赞助\n修复了错误的存储库网址\n修复了错误"
+      },
       "1.2.17": {
         "en": "Fixed issues with workflow and issues detexcted by ioBroker-Bot\nUpdated Packages",
         "de": "Workflow-Probleme und vom ioBroker-Bot erkannte Probleme behoben\nNeue Pakete",
@@ -81,19 +94,6 @@
         "pl": "Aktualizacja przepływów roboczych\nAktualizacja pakietów\nAktualizacja pliku blokady pakietu",
         "uk": "Оновлені робочі процеси\nОновлені пакети\nОновлений файл блокування пакета",
         "zh-cn": "更新的工作流程\n更新软件包\n更新软件包锁定文件"
-      },
-      "1.2.9": {
-        "en": "Fixed #33\nFixed #34",
-        "de": "Behoben #33\nBehoben #34",
-        "ru": "Фиксированный #33\nФиксированный #34",
-        "pt": "Fixo # 33\nFixo # 34",
-        "nl": "Vast #33\nVast #34",
-        "fr": "Correction #33\nCorrection n°34",
-        "it": "Fisso #33\nFisso #34",
-        "es": "Arreglado #33\nArreglado #34",
-        "pl": "Naprawiono # 33\nNaprawiono # 34",
-        "uk": "Виправлено #33\nВиправлено #34",
-        "zh-cn": "固定 # 33\n固定的34号"
       }
     },
     "titleLang": {

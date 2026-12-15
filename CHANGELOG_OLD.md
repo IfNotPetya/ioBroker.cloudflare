@@ -1,8 +1,13 @@
 # Older changes
+## 1.2.13 (2026-09-18)
+* Fixed some issues with npm
+* Fixed S5004
+* Converted Translations
+
+
 ## 1.2.12 (2026-09-18)
 * Fixed ioBroker Bot issues
 * Updated packages.json
-
 
 ## 1.2.11 (2026-05-16)
 * Fixed #41
